@@ -10,7 +10,7 @@
   "author": "Nelson Wenner",
   "license": "ISC",
   "dependencies": {
-    "amqplib": "^0.5.5",
+    "amqplib": "^0.10.9",
     "death": "^1.1.0",
     "dotenv": "^8.2.0"
   }
